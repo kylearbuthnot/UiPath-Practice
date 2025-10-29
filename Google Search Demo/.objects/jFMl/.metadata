@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Google",
+  "Type": "App",
+  "Id": "jFMlkubRrkejptzW1Gprgw",
+  "Reference": "p0hFc6fx-02Shm22K-gBjw/jFMlkubRrkejptzW1Gprgw",
+  "Created": "2025-10-29T16:11:16.2638961Z",
+  "Updated": "2025-10-29T16:11:16.2638961Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

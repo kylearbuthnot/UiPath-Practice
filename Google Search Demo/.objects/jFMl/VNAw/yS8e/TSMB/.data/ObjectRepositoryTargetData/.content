@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ga3_KSC8Lke1hevEKoOZ0Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="dae796e1-86f8-43c3-ab06-3fff5ce9774a" CvElementArea="461, 610, 1016, 94" CvType="InputBox" DesignTimeRectangle="545, 617, 777, 87" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='APjFqb' tag='TEXTAREA' /&gt;" Guid="f522e3b0-b919-4d00-b23c-8063d8972165" ScopeSelectorArgument="&lt;html app='brave.exe' title='Google' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2110cb16fca30507422703fe0d73dae0.png" xmlns="">0AsfYUhRqdUWS5cu90i5jOw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

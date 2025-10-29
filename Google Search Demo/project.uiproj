@@ -1,0 +1,6 @@
+{
+  "Name": "Google Search Demo",
+  "ProjectType": "Process",
+  "Description": "This process will simply do a google search by prompting the user for what they want to search for. Then it will place the first result into an excel file.",
+  "MainFile": "Main.xaml"
+}

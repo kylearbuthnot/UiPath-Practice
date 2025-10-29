@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tM2Qi4xkCEu1m7Tr2HM6zQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="c0a536bf-ae5b-4cf1-9c48-908eb60678cd" CvType="AnyWordGroup" DesignTimeRectangle="40, 705, 914, 54" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H3' idx='1' /&gt;" Guid="b2aafbd1-6375-45fa-b830-25cc4f27300d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Basics - UiPath - Google Search' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="109, 639, 530, 66" FuzzySelectorArgument="&lt;webctrl type='' parentid='rso' tag='DIV' class='q0vns' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='UiPath&amp;#xA;https://www.uipath.com › blog › learning-robotic-proces...' /&gt;" Guid="f4fb614e-f040-4dc8-a705-8c1fa968e6e0" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="83faa946ea79e5ab8caeb54975992503.png" xmlns="">0zjYhvMrCqE6VNiboOk9Z_w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

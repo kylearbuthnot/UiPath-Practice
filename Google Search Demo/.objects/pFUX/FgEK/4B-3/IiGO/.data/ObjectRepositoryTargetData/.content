@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ocfKWfg_7EK3l-vV0M-w5w" Reference="p0hFc6fx-02Shm22K-gBjw/IiGODxX2m0i8_WccGL3MJA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="42f0060a-6f09-4b19-9111-52e48451e702" CvTextArea="38, 719, 883, 31" CvTextArgument="Learn Robotic Process Automation with RPA Tutorials for" CvType="Text" DesignTimeRectangle="40, 650, 914, 89" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='A' class='zReHs' visibleinnertext='Learn Robotic Process Automation with RPA Tutorials for ...&amp;#xA;&amp;#xA;UiPath&amp;#xA;https://www.uipath.com › blog › learning-robotic-proces...' /&gt;" Guid="a3263ed7-ff31-447d-9039-12a56c94b17d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Basics - UiPath - Google Search' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="6fa5b8c58e334661121df84658843d7d.png" xmlns="">0KiO4bsN1BECEAG20oOY0RQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

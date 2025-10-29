@@ -1,0 +1,13 @@
+﻿{
+  "Name": "",
+  "Type": "Screen",
+  "Id": "Q8OV2q2Ij0uiLjpSOBWBUw",
+  "Reference": "p0hFc6fx-02Shm22K-gBjw/Q8OV2q2Ij0uiLjpSOBWBUw",
+  "ParentRef": "p0hFc6fx-02Shm22K-gBjw/VNAwmGO2bkObTeBaX2oADA",
+  "Created": "2025-10-29T17:01:38.7763928Z",
+  "Updated": "2025-10-29T17:01:38.7763928Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

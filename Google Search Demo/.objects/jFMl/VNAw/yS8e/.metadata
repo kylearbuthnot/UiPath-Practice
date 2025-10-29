@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Google",
+  "Type": "Screen",
+  "Id": "yS8eaza8fUaB6EURu17zeQ",
+  "Reference": "p0hFc6fx-02Shm22K-gBjw/yS8eaza8fUaB6EURu17zeQ",
+  "ParentRef": "p0hFc6fx-02Shm22K-gBjw/VNAwmGO2bkObTeBaX2oADA",
+  "Created": "2025-10-29T16:11:16.4794493Z",
+  "Updated": "2025-10-29T16:11:16.4794493Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

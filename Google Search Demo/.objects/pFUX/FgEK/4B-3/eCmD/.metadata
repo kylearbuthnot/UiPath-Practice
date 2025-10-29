@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Learn Robotic Process A…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "eCmDduFqYES8qhwSPp996A",
+  "Reference": "p0hFc6fx-02Shm22K-gBjw/eCmDduFqYES8qhwSPp996A",
+  "ParentRef": "p0hFc6fx-02Shm22K-gBjw/4B-3iScLt0qpBbYXsVbwpw",
+  "Created": "2025-10-29T19:26:29.5267012Z",
+  "Updated": "2025-10-29T19:26:29.5267012Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
